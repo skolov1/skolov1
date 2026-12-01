@@ -18,7 +18,7 @@
 
 ### 🚀 Featured Projects
 
-- **[Project for the Ong do Povo](https://github.com/skolov1/ProjetoIntegrador_OngDoPovo)** — a full-stack project featuring a landing page and a dashboard for management of the Ong's inside work.
+- **[Project for the Ong do Povo](https://github.com/skolov1/ProjetoIntegrador_OngDoPovo)** — a full-stack project featuring a landing page and a dashboard for management of the Ngo's inside work.
 
 ### 🛠️ Tools & Technologies
 
